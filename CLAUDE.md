@@ -15,12 +15,9 @@ Local Makefile overrides:
 - `GHPAGES_SRC` - `build/app/`
 - `ICONS_RENDERS` - the favicon's PNG fallback and the home screen icon, from `static/icon.svg`
 - `USE_JSDOM` - jsdom is a development dependency (the page's and the art's tests)
-- `RELEASE_AGE_EXCLUDE` - PicoVox (the maintainer's own)
+- `RELEASE_AGE_EXCLUDE` - PicoHear, PicoVox, and voice-commands (the maintainer's own)
 - `LINT_ARGS`, `C8_ARGS`, `JSDOC_ARGS` - not the generated `lib/commands.js`
 - `commit` also depends on `app`; `test`, `cover`, and `doc` depend on `lib/commands.js`
-- `build/npm.build` depends on `build/siblings.build`, which deletes `node_modules/picohear` and
-  `node_modules/voice-commands` when `../picohear` or `../voice-commands` change, so npm copies them again (`.npmrc`'s
-  `install-links` - a copy, not a link, for static hosts)
 
 Project-specific targets:
 
@@ -29,7 +26,8 @@ Project-specific targets:
   `node_modules/<package>/` (where the page's import map has them)
 - `make run` - serve the repository (for the user, not for a coding agent - it starts a server that never returns)
 - `make validate` - the voice commands with the spoken development cases (`test/voice-dev.json`, 8 macOS voices,
-  about 4 minutes). Don't change a case to make it pass.
+  about 4 minutes), with voice-commands' validator, from its checkout beside this one (`../voice-commands` - the npm
+  package doesn't have it). Don't change a case to make it pass.
 
 ## Responsible Maintenance
 
@@ -42,7 +40,6 @@ simplification loop.
 `node --test test/testGame.js`.
 
 The runtime dependencies - PicoHear, PicoVox, and voice-commands - are the maintainer's own, by the maintainer's choice.
-PicoHear and voice-commands come from the checkouts beside this one (`file:` dependencies) until they are published.
 
 ## Code
 

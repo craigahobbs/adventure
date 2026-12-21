@@ -28,7 +28,7 @@ include Makefile.base
 
 
 # The maintainer's own packages are exempt from the minimum release age
-RELEASE_AGE_EXCLUDE := picovox
+RELEASE_AGE_EXCLUDE := picohear picovox voice-commands
 
 
 # The generated voice commands module (lib/commands.js) isn't linted, covered, or documented
@@ -47,18 +47,6 @@ help:
 
 # The tests and the documentation import the compiled voice commands
 _test _cover _doc: lib/commands.js
-
-
-# PicoHear and voice-commands come from the checkouts beside this one until they're published: copied, not linked
-# (.npmrc's install-links - a static host may not follow links), and copied again when they change (npm keeps a copy of
-# the same version)
-build/npm.build: build/siblings.build
-
-build/siblings.build: $(wildcard ../picohear/package.json ../picohear/lib/*.js ../picohear/lib/models/* \
-		../voice-commands/package.json ../voice-commands/lib/*.js ../voice-commands/tools/compileCommands.js)
-	rm -rf node_modules/picohear node_modules/voice-commands
-	mkdir -p $(dir $@)
-	touch $@
 
 
 # Compile the voice commands (commands.json) to lib/commands.js - the commands' regular expressions, and the phrase model
