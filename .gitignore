@@ -1,0 +1,7 @@
+/build/
+/node_modules/
+/Makefile.base
+/jsdoc.json
+/package-lock.json
+/lib/commands.js
+.DS_Store
