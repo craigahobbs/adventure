@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>The Heartfire of Wickhollow</title>
+    <meta name="description" content="A fantasy text adventure, read aloud and played entirely by voice, in the browser">
+    <meta name="theme-color" content="#0b1124">
+    <link rel="icon" href="static/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="static/icon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="static/apple-touch-icon.png">
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <main class="game">
+        <section id="stage" class="stage">
+            <div id="scenes" class="scenes"></div>
+            <div id="particles" class="particles" aria-hidden="true"></div>
+            <header class="hud">
+                <div id="title" class="title"></div>
+                <div id="score" class="score" title="Score"><span id="score-value">0</span><small>/100</small></div>
+            </header>
+            <ul id="inventory" class="inventory" aria-label="What you carry"></ul>
+            <div id="banner" class="banner" hidden></div>
+        </section>
+        <section class="story">
+            <div id="log" class="log"></div>
+            <footer class="voice">
+                <div id="orb" class="orb" data-state="off" data-speaking="false" title="Off" aria-hidden="true">
+                    <svg viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>
+                </div>
+                <p id="caption" class="caption" role="status"></p>
+            </footer>
+        </section>
+    </main>
+    <div id="start" class="start">
+        <div class="start-art" aria-hidden="true">
+            <svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="90" fill="#ffb347" opacity="0.15"/>
+                <path d="M100 160 C58 158 60 110 100 40 C140 110 142 158 100 160Z" fill="#ff7a2f"/>
+                <path d="M100 160 C74 158 76 124 100 80 C124 124 126 158 100 160Z" fill="#ffd27a"/>
+                <path d="M100 160 C88 158 90 138 100 116 C110 138 112 158 100 160Z" fill="#fff4d6"/></svg>
+        </div>
+        <h1>The Heartfire of Wickhollow</h1>
+        <p class="subtitle">A fantasy adventure, read aloud and played by voice</p>
+        <p class="tap">Tap to begin</p>
+        <p class="note">You play by speaking - the page listens through your microphone. Speech is recognized in this page, and
+            no audio leaves your device. Headphones help it hear you over the narrator.</p>
+    </div>
+    <script type="importmap">{"imports": {
+        "picohear": "./node_modules/picohear/lib/index.js",
+        "picovox/": "./node_modules/picovox/",
+        "voice-commands": "./node_modules/voice-commands/lib/index.js"
+    }}</script>
+    <script type="module">
+        import {main} from './lib/app.js';
+        main(window);
+    </script>
+</body>
+</html>
