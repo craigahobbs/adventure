@@ -27,10 +27,6 @@ USE_JSDOM := 1
 include Makefile.base
 
 
-# The maintainer's own packages are exempt from the minimum release age
-RELEASE_AGE_EXCLUDE := picohear picovox voice-commands
-
-
 # The generated voice commands module (lib/commands.js) isn't linted, covered, or documented
 LINT_ARGS := $(LINT_ARGS) --ignore-pattern 'lib/commands.js'
 C8_ARGS := $(C8_ARGS) --exclude='**/lib/commands.js'
