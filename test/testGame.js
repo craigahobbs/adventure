@@ -524,6 +524,27 @@ test('touching, looking behind (moving), and putting things down', () => {
 });
 
 
+test('the things the story names - each answers to its name', () => {
+    // The cottage's odds and ends - wicks, tools, oil, and cloth, in the chest and on the workbench
+    const cottage = new Game();
+    cottage.act('go', {'direction': 'west'});
+    for (const thing of ['wicks', 'tools', 'oil', 'cloth']) {
+        assert.match(said(cottage.act('take', {thing})), /^Your lantern is full of oil, .* your lantern and your tinderbox\.$/);
+    }
+    assert.match(said(cottage.act('examine', {'thing': 'oil'})), /^Spare wicks, a jug of lamp oil/);
+    cottage.act('go', {'direction': 'east'});
+    assert.match(said(cottage.act('take', {'thing': 'oil'})), /^You don't see any lamp oil here\.$/);
+
+    // The crystal wall's shards - only once it shatters
+    const crystals = playedTo(stepOf('ring', {'thing': 'bell'}));
+    assert.match(said(crystals.act('take', {'thing': 'wall'})), /^You can't take that\.$/);
+    assert.match(said(crystals.act('take', {'thing': 'shards'})), /^You don't see any shards here\.$/);
+    crystals.act('ring', {'thing': 'bell'});
+    assert.match(said(crystals.act('take', {'thing': 'shards'})), /^The shards are as sharp as knives/);
+    assert.match(said(crystals.act('examine', {'thing': 'shards'})), /crystal/i);
+});
+
+
 test('Martha - what she makes of what she is given', () => {
     const game = playedTo(stepOf('light', {'thing': 'hearth'}));
     assert.match(said(game.act('give', {'thing': 'sapphire'})), /^Treasure from under the hill!/);
