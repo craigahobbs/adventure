@@ -66,7 +66,10 @@ The game:
 - `lib/sounds.js` - the sound effects
 - `lib/app.js` - the page: the scene, the story, and the voice commands
 - `commands.json` - the voice commands, compiled to `lib/commands.js` (`make commands`)
-- `test/voice-dev.json` - spoken test cases for the voice commands (`make validate` - macOS, about 4 minutes)
+- `test/voice-dev.json` - spoken test cases for the voice commands (`make validate` - macOS, about 8 minutes)
+- `test/voice-heldout.json` - held-out spoken cases, written from the commands' descriptions alone - for measuring, not
+  for writing patterns (`node ../voice-commands/tools/validate.js test/voice-heldout.json --voices=all
+  --commands=commands.json` - 28 voices)
 
 To publish the game to GitHub Pages, `make gh-pages` copies `build/app/` to the `gh-pages` branch's checkout beside this
 one (`../adventure.gh-pages`).

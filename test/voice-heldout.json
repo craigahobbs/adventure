@@ -1,0 +1,446 @@
+{
+    "commands": {
+        "help": [
+            "help",
+            "help me",
+            "what can I say",
+            "what are my options",
+            "how do I play this",
+            "I need some help",
+            "how does this game work",
+            "what commands can I use",
+            "what am I supposed to say"
+        ],
+        "stop": [
+            "stop",
+            "stop talking",
+            "be quiet",
+            "shush",
+            "okay that's enough",
+            "quiet please"
+        ],
+        "repeat": [
+            "say that again",
+            "what did you say",
+            "could you repeat that",
+            "sorry, come again",
+            "repeat the last part",
+            "pardon me"
+        ],
+        "faster": [
+            "faster",
+            "speed up",
+            "talk faster please",
+            "can you read a little quicker",
+            "speak more quickly"
+        ],
+        "slower": [
+            "slower",
+            "slow down",
+            "please talk more slowly",
+            "can you read a bit slower",
+            "you're going too fast"
+        ],
+        "newGame": [
+            "start over",
+            "start a new game",
+            "restart the game",
+            "let's begin a new game",
+            "I want to start from the beginning"
+        ],
+        "stopListening": [
+            "stop listening",
+            "quit",
+            "turn off the microphone",
+            "stop listening to me please",
+            "I quit the game",
+            "mute the mic"
+        ],
+        "hello": [
+            "hi",
+            "hello there",
+            "hey there",
+            "good evening",
+            "howdy"
+        ],
+        "thanks": [
+            "thanks",
+            "thank you so much",
+            "thanks a lot",
+            "cheers",
+            "much appreciated"
+        ],
+        "go": [
+            {"phrase": "north", "values": {"direction": "north"}},
+            {"phrase": "go south", "values": {"direction": "south"}},
+            {"phrase": "head east", "values": {"direction": "east"}},
+            {"phrase": "walk west", "values": {"direction": "west"}},
+            {"phrase": "please go north", "values": {"direction": "north"}},
+            {"phrase": "let's go up", "values": {"direction": "up"}},
+            {"phrase": "go downstairs", "values": {"direction": "down"}},
+            {"phrase": "go inside", "values": {"direction": "in"}},
+            {"phrase": "head outside", "values": {"direction": "out"}},
+            {"phrase": "I want to go east", "values": {"direction": "east"}}
+        ],
+        "goTo": [
+            {"phrase": "go to the chapel", "values": {"place": "chapel"}},
+            {"phrase": "walk over to the mill", "values": {"place": "mill"}},
+            {"phrase": "let's head to my cottage", "values": {"place": "cottage"}},
+            {"phrase": "take me to the library", "values": {"place": "library"}},
+            {"phrase": "go to the bell tower", "values": {"place": "belfry"}},
+            {"phrase": "head to the mill yard", "values": {"place": "yard"}},
+            {"phrase": "I want to go to the root cellar", "values": {"place": "cellar"}},
+            {"phrase": "go to the crystal cavern", "values": {"place": "cavern"}},
+            {"phrase": "return to the square", "values": {"place": "square"}},
+            {"phrase": "go into the glowing grotto", "values": {"place": "grotto"}},
+            {"phrase": "walk to the clockwork gate", "values": {"place": "gate"}},
+            {"phrase": "go to the heart of the hill", "values": {"place": "forge"}}
+        ],
+        "back": [
+            "go back",
+            "back",
+            "turn back",
+            "go back the way I came",
+            "let's head back"
+        ],
+        "look": [
+            "look",
+            "look around",
+            "where am I",
+            "what's in this room",
+            "describe the room",
+            "what do I see",
+            "what's here",
+            "look around the room please",
+            "tell me what's around me"
+        ],
+        "examine": [
+            {"phrase": "examine the chest", "values": {"thing": "chest"}},
+            {"phrase": "look at the lantern", "values": {"thing": "lantern"}},
+            {"phrase": "inspect the altar", "values": {"thing": "altar"}},
+            {"phrase": "check out the handprints", "values": {"thing": "handprints"}},
+            {"phrase": "look at the great bell", "values": {"thing": "greatBell"}},
+            {"phrase": "examine the tinder box", "values": {"thing": "tinderbox"}},
+            {"phrase": "take a closer look at the crystal wall", "values": {"thing": "wall"}},
+            {"phrase": "what does the gear look like", "values": {"thing": "gear"}},
+            {"phrase": "look at it", "values": {"thing": "it"}},
+            {"phrase": "examine Martha", "values": {"thing": "martha"}},
+            {"phrase": "study the stone face", "values": {"thing": "face"}},
+            {"phrase": "inspect the water wheel", "values": {"thing": "wheel"}}
+        ],
+        "take": [
+            {"phrase": "take the lantern", "values": {"thing": "lantern"}},
+            {"phrase": "grab the tinderbox", "values": {"thing": "tinderbox"}},
+            {"phrase": "pick up the silver bell", "values": {"thing": "bell"}},
+            {"phrase": "get the paddle", "values": {"thing": "paddle"}},
+            {"phrase": "take it", "values": {"thing": "it"}},
+            {"phrase": "I'll grab the flute", "values": {"thing": "flute"}},
+            {"phrase": "pick up the gear", "values": {"thing": "gear"}},
+            {"phrase": "could you take the hourglass", "values": {"thing": "hourglass"}},
+            {"phrase": "take the star sapphire", "values": {"thing": "sapphire"}},
+            {"phrase": "pick up lantern", "values": {"thing": "lantern"}},
+            {"phrase": "take the heartfire", "values": {"thing": "fire"}}
+        ],
+        "takeAll": [
+            "take everything",
+            "take all",
+            "grab everything",
+            "pick up everything here",
+            "take it all"
+        ],
+        "drop": [
+            {"phrase": "drop the bell", "values": {"thing": "bell"}},
+            {"phrase": "drop it", "values": {"thing": "it"}},
+            {"phrase": "put down the paddle", "values": {"thing": "paddle"}},
+            {"phrase": "set the flute down", "values": {"thing": "flute"}},
+            {"phrase": "leave the hourglass here", "values": {"thing": "hourglass"}}
+        ],
+        "inventory": [
+            "inventory",
+            "what am I holding",
+            "what do I have",
+            "what's in my pack",
+            "check my bag",
+            "list my items",
+            "what have I got on me",
+            "show me my inventory",
+            "what's in my backpack"
+        ],
+        "open": [
+            {"phrase": "open the chest", "values": {"thing": "chest"}},
+            {"phrase": "open it", "values": {"thing": "it"}},
+            {"phrase": "open the trapdoor", "values": {"thing": "trapdoor"}},
+            {"phrase": "could you open the chest", "values": {"thing": "chest"}},
+            {"phrase": "pull open the trapdoor", "values": {"thing": "trapdoor"}},
+            {"phrase": "open the stone door", "values": {"thing": "door"}},
+            {"phrase": "open the gate", "values": {"thing": "gate"}},
+            {"phrase": "open up the lantern", "values": {"thing": "lantern"}},
+            {"phrase": "try opening the door", "values": {"thing": "door"}}
+        ],
+        "close": [
+            {"phrase": "close the chest", "values": {"thing": "chest"}},
+            {"phrase": "shut the trapdoor", "values": {"thing": "trapdoor"}},
+            {"phrase": "close it", "values": {"thing": "it"}},
+            {"phrase": "shut the chest please", "values": {"thing": "chest"}},
+            {"phrase": "close the trap door", "values": {"thing": "trapdoor"}}
+        ],
+        "light": [
+            {"phrase": "light the lantern", "values": {"thing": "lantern"}},
+            {"phrase": "light it", "values": {"thing": "it"}},
+            {"phrase": "light the hearth", "values": {"thing": "hearth"}},
+            {"phrase": "light up the lantern", "values": {"thing": "lantern"}},
+            {"phrase": "turn on the lantern", "values": {"thing": "lantern"}},
+            {"phrase": "light the great hearth", "values": {"thing": "hearth"}},
+            {"phrase": "light the lantern with the tinderbox", "values": {"thing": "lantern"}},
+            {"phrase": "please light my lantern", "values": {"thing": "lantern"}},
+            {"phrase": "ignite the lantern", "values": {"thing": "lantern"}}
+        ],
+        "extinguish": [
+            {"phrase": "blow out the lantern", "values": {"thing": "lantern"}},
+            {"phrase": "put it out", "values": {"thing": "it"}},
+            {"phrase": "extinguish the lantern", "values": {"thing": "lantern"}},
+            {"phrase": "snuff out the lantern", "values": {"thing": "lantern"}},
+            {"phrase": "turn off the lantern", "values": {"thing": "lantern"}}
+        ],
+        "read": [
+            {"phrase": "read the book", "values": {"thing": "book"}},
+            {"phrase": "read the words", "values": {"thing": "words"}},
+            {"phrase": "read it", "values": {"thing": "it"}},
+            {"phrase": "read the carved words", "values": {"thing": "words"}},
+            {"phrase": "what does the book say", "values": {"thing": "book"}}
+        ],
+        "ring": [
+            {"phrase": "ring the silver bell", "values": {"thing": "bell"}},
+            {"phrase": "ring it", "values": {"thing": "it"}},
+            {"phrase": "ring the great bell", "values": {"thing": "greatBell"}},
+            {"phrase": "shake the bell", "values": {"thing": "bell"}},
+            {"phrase": "let's ring the little bell", "values": {"thing": "bell"}}
+        ],
+        "playMusic": [
+            {"phrase": "play the flute", "values": {"thing": "flute"}},
+            {"phrase": "play it", "values": {"thing": "it"}},
+            {"phrase": "play a tune on the flute", "values": {"thing": "flute"}},
+            {"phrase": "play the flute for the salamander", "values": {"thing": "flute"}},
+            {"phrase": "play some music"}
+        ],
+        "move": [
+            {"phrase": "move the sacks", "values": {"thing": "sacks"}},
+            {"phrase": "push the sacks aside", "values": {"thing": "sacks"}},
+            {"phrase": "drag the sacks out of the way", "values": {"thing": "sacks"}},
+            {"phrase": "move it", "values": {"thing": "it"}},
+            {"phrase": "shove the millstone", "values": {"thing": "millstone"}}
+        ],
+        "turn": [
+            {"phrase": "turn the crank", "values": {"thing": "crank"}},
+            {"phrase": "turn it", "values": {"thing": "it"}},
+            {"phrase": "spin the crank", "values": {"thing": "crank"}},
+            {"phrase": "turn the hourglass over", "values": {"thing": "hourglass"}},
+            {"phrase": "turn the water wheel", "values": {"thing": "wheel"}}
+        ],
+        "use": [
+            {"phrase": "use the tinderbox", "values": {"thing": "tinderbox"}},
+            {"phrase": "use the paddle", "values": {"thing": "paddle"}},
+            {"phrase": "use it", "values": {"thing": "it"}},
+            {"phrase": "use the gear", "values": {"thing": "gear"}},
+            {"phrase": "use my lantern", "values": {"thing": "lantern"}},
+            {"phrase": "use the crank", "values": {"thing": "crank"}},
+            {"phrase": "try using the boat", "values": {"thing": "boat"}},
+            {"phrase": "I want to use the flute", "values": {"thing": "flute"}},
+            {"phrase": "put the gear in the socket", "values": {"thing": "gear"}}
+        ],
+        "put": [
+            {"phrase": "put the lantern on the bed", "values": {"thing": "lantern"}},
+            {"phrase": "put the bell on the altar", "values": {"thing": "bell"}},
+            {"phrase": "set the flute on the workbench", "values": {"thing": "flute"}},
+            {"phrase": "put the paddle in the chest", "values": {"thing": "paddle"}},
+            {"phrase": "place the hourglass on the desk", "values": {"thing": "hourglass"}}
+        ],
+        "give": [
+            {"phrase": "give the lantern to Martha", "values": {"thing": "lantern"}},
+            {"phrase": "give the sapphire to Martha", "values": {"thing": "sapphire"}},
+            {"phrase": "give it to her", "values": {"thing": "it"}},
+            {"phrase": "offer the flute to the salamander", "values": {"thing": "flute"}},
+            {"phrase": "hand over the hourglass", "values": {"thing": "hourglass"}}
+        ],
+        "attack": [
+            {"phrase": "attack the salamander", "values": {"thing": "salamander"}},
+            {"phrase": "hit the crystal wall", "values": {"thing": "wall"}},
+            {"phrase": "kill the salamander", "values": {"thing": "salamander"}},
+            {"phrase": "smash the crystals", "values": {"thing": "crystals"}},
+            {"phrase": "attack it", "values": {"thing": "it"}}
+        ],
+        "talk": [
+            {"phrase": "talk to Martha", "values": {"thing": "martha"}},
+            {"phrase": "speak with Martha", "values": {"thing": "martha"}},
+            {"phrase": "talk to the stone face", "values": {"thing": "face"}},
+            {"phrase": "chat with the salamander", "values": {"thing": "salamander"}},
+            {"phrase": "have a chat with Martha", "values": {"thing": "martha"}}
+        ],
+        "touch": [
+            {"phrase": "touch the crystals", "values": {"thing": "crystals"}},
+            {"phrase": "feel the handprints", "values": {"thing": "handprints"}},
+            {"phrase": "touch it", "values": {"thing": "it"}},
+            {"phrase": "pet the salamander", "values": {"thing": "salamander"}},
+            {"phrase": "run my fingers over the pillar", "values": {"thing": "pillar"}}
+        ],
+        "eat": [
+            {"phrase": "eat a mushroom", "values": {"thing": "mushrooms"}},
+            {"phrase": "eat the turnips", "values": {"thing": "turnips"}},
+            {"phrase": "eat it", "values": {"thing": "it"}},
+            {"phrase": "take a bite of the turnip", "values": {"thing": "turnips"}},
+            {"phrase": "nibble on the mushrooms", "values": {"thing": "mushrooms"}}
+        ],
+        "drink": [
+            {"phrase": "drink the water", "values": {"thing": "water"}},
+            {"phrase": "drink from the stream", "values": {"thing": "stream"}},
+            {"phrase": "drink it", "values": {"thing": "it"}},
+            {"phrase": "take a sip from the river", "values": {"thing": "river"}},
+            {"phrase": "drink from the pool", "values": {"thing": "pool"}}
+        ],
+        "climb": [
+            {"phrase": "climb the ladder", "values": {"thing": "ladder"}},
+            {"phrase": "climb the stairs", "values": {"thing": "stairs"}},
+            {"phrase": "climb up the roots", "values": {"thing": "roots"}},
+            {"phrase": "climb it", "values": {"thing": "it"}},
+            {"phrase": "climb into the boat", "values": {"thing": "boat"}}
+        ],
+        "cross": [
+            "row across the river",
+            "cross over",
+            "row to the other side",
+            "row the boat across",
+            "let's cross the river"
+        ],
+        "swim": [
+            "swim",
+            "go for a swim",
+            "swim across",
+            "jump in and swim",
+            "I'll try swimming"
+        ],
+        "listen": [
+            "listen",
+            "listen carefully",
+            "what can I hear",
+            "what do I hear",
+            "listen closely"
+        ],
+        "wait": [
+            "wait",
+            "wait a bit",
+            "let's just wait here",
+            "wait for a while",
+            "do nothing for a minute"
+        ],
+        "sleep": [
+            "sleep",
+            "take a nap",
+            "get some sleep",
+            "lie down and sleep",
+            "I want to go to bed"
+        ],
+        "score": [
+            "score",
+            "what's my score",
+            "how many points do I have",
+            "check my score",
+            "what's my rank"
+        ],
+        "hint": [
+            "hint",
+            "I'm stuck",
+            "can I get a hint",
+            "I need a clue",
+            "any hints",
+            "what should I do next"
+        ],
+        "answer": [
+            "shadow",
+            "the answer is shadow",
+            "your name is shadow",
+            "is it a shadow",
+            "my shadow",
+            "I think it's a shadow"
+        ],
+        "guess": [
+            "the answer is darkness",
+            "the answer is the moon",
+            "is it a candle",
+            "I think it's smoke",
+            "my answer is night",
+            "the answer is a reflection"
+        ],
+        "tryAgain": [
+            "try again",
+            "let me try that again",
+            "can I try again",
+            "give me another chance",
+            "undo that",
+            "go back to before I died"
+        ],
+        "yes": [
+            "yes",
+            "yeah",
+            "yes please",
+            "sure, do it"
+        ],
+        "no": [
+            "no",
+            "nope",
+            "no thanks",
+            "never mind"
+        ]
+    },
+    "none": [
+        {"phrase": "uh", "context": "play"},
+        {"phrase": "um", "context": "play"},
+        {"phrase": "hmm", "context": "play"},
+        {"phrase": "okay so", "context": "play"},
+        {"phrase": "uh huh", "context": "play"},
+        {"phrase": "well", "context": "play"},
+        {"phrase": "oh wow", "context": "play"},
+        {"phrase": "huh, interesting", "context": "play"},
+        {"phrase": "hmm, let me think", "context": "play"},
+        {"phrase": "where was I", "context": "play"},
+        {"phrase": "I wonder what the bell does", "context": "play"},
+        {"phrase": "the lantern is so pretty", "context": "play"},
+        {"phrase": "maybe I should go north later", "context": "play"},
+        {"phrase": "Martha seems really nice", "context": "play"},
+        {"phrase": "I bet the gear goes somewhere", "context": "play"},
+        {"phrase": "the salamander looks scary", "context": "play"},
+        {"phrase": "why is it so dark down here", "context": "play"},
+        {"phrase": "I should have grabbed the paddle earlier", "context": "play"},
+        {"phrase": "the music in this game is nice", "context": "play"},
+        {"phrase": "this mill is kind of creepy", "context": "play"},
+        {"phrase": "I hate turnips", "context": "play"},
+        {"phrase": "I don't remember where the chest was", "context": "play"},
+        {"phrase": "those crystals were beautiful", "context": "play"},
+        {"phrase": "the chapel window looks cool", "context": "play"},
+        {"phrase": "I think the library comes after the river", "context": "play"},
+        {"phrase": "this is a fun game", "context": "play"},
+        {"phrase": "that was a weird puzzle", "context": "play"},
+        {"phrase": "the narrator has a nice voice", "context": "play"},
+        {"phrase": "hey, dinner's ready", "context": "play"},
+        {"phrase": "mom, I'm playing a game", "context": "play"},
+        {"phrase": "someone's at the door", "context": "play"},
+        {"phrase": "I'll be there in a minute", "context": "play"},
+        {"phrase": "honey, have you seen my keys", "context": "play"},
+        {"phrase": "did anyone feed the dog", "context": "play"},
+        {"phrase": "come see this, it's cool", "context": "play"},
+        {"phrase": "be right back", "context": "play"},
+        {"phrase": "what time is it", "context": "play"},
+        {"phrase": "I'm going to grab a snack", "context": "play"},
+        {"phrase": "the kids are asleep upstairs", "context": "play"},
+        {"phrase": "oh no", "context": "play"},
+        {"phrase": "that's so cool", "context": "play"},
+        {"phrase": "so anyway", "context": "play"},
+        {"phrase": "hmm, a riddle", "context": "door"},
+        {"phrase": "that's a hard one", "context": "door"},
+        {"phrase": "um, let me think about it", "context": "door"},
+        {"phrase": "she has a creepy voice", "context": "door"},
+        {"phrase": "um", "context": "yesNo"},
+        {"phrase": "hmm, let me think", "context": "yesNo"},
+        {"phrase": "uh, well", "context": "yesNo"},
+        {"phrase": "oh, interesting", "context": "yesNo"}
+    ]
+}

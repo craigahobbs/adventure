@@ -25,8 +25,12 @@ Project-specific targets:
   `node_modules/<package>/` (where the page's import map has them)
 - `make run` - serve the repository (for the user, not for a coding agent - it starts a server that never returns)
 - `make validate` - the voice commands with the spoken development cases (`test/voice-dev.json`, 8 macOS voices,
-  about 4 minutes), with voice-commands' validator, from its checkout beside this one (`../voice-commands` - the npm
+  about 8 minutes), with voice-commands' validator, from its checkout beside this one (`../voice-commands` - the npm
   package doesn't have it). Don't change a case to make it pass.
+- `test/voice-heldout.json` - held-out cases, written from the choice model alone (each command's description and
+  examples): don't read it when writing patterns. Measure with `node ../voice-commands/tools/validate.js
+  test/voice-heldout.json --voices=all --commands=<old commands.json> --commands=commands.json` (28 voices), and say so
+  if a change was tuned on it.
 
 ## Responsible Maintenance
 
