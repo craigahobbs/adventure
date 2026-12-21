@@ -24,9 +24,9 @@
         "url": "https://github.com/craigahobbs"
     },
     "dependencies": {
-        "picohear": "~1.0",
+        "picohear": "~1.1",
         "picovox": "~2.0",
-        "voice-commands": "~1.0"
+        "voice-commands": "~1.1"
     },
     "scripts": {
         "test": "node --test"
