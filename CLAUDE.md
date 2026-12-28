@@ -15,7 +15,7 @@ Local Makefile overrides:
 - `GHPAGES_SRC` - `build/app/`
 - `ICONS_RENDERS` - the favicon's PNG fallback and the home screen icon, from `static/icon.svg`
 - `USE_JSDOM` - jsdom is a development dependency (the page's and the art's tests)
-- `LINT_ARGS`, `C8_ARGS`, `JSDOC_ARGS` - not the generated `lib/commands.js`
+- `LINT_ARGS`, `COVER_ARGS`, `JSDOC_ARGS` - not the generated `lib/commands.js`
 - `commit` also depends on `app`; `test`, `cover`, and `doc` depend on `lib/commands.js`
 
 Project-specific targets:

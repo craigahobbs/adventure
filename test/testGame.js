@@ -462,6 +462,16 @@ test('hints - where the player is first, a nudge before the answer, and where th
     assert.match(hint(playedTo(stepOf('use', {'thing': 'gear'}))), /^The clockwork gate is missing one of its gears\.$/);
     assert.match(hint(playedTo(stepOf('take', {'thing': 'hourglass'}))), /^The clockwork gate, east of the library, is missing/);
 
+    // The paddle and the flute, passed by - where they are
+    const passed = (thing, index) => {
+        const game = new Game();
+        game.start();
+        play(game, WALKTHROUGH.slice(0, index).filter(([id, values = {}]) => !(id === 'take' && values.thing === thing)));
+        return game;
+    };
+    assert.match(hint(passed('paddle', stepOf('goTo', {'place': 'tunnel'}))), /^There is a paddle in the root cellar\./);
+    assert.match(hint(passed('flute', stepOf('turn', {'thing': 'crank'}) + 1)), /There is a flute on the chapel altar\.$/);
+
     // Across the river, without the paddle - where it was left
     const library = playedTo(stepOf('take', {'thing': 'hourglass'}));
     library.act('drop', {'thing': 'paddle'});

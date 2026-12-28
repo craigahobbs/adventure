@@ -29,7 +29,7 @@ include Makefile.base
 
 # The generated voice commands module (lib/commands.js) isn't linted, covered, or documented
 LINT_ARGS := $(LINT_ARGS) --ignore-pattern 'lib/commands.js'
-C8_ARGS := $(C8_ARGS) --exclude='**/lib/commands.js'
+COVER_ARGS := $(COVER_ARGS) --test-coverage-exclude='lib/commands.js'
 JSDOC_ARGS := -c jsdoc.json -r README.md $(filter-out lib/commands.js,$(wildcard lib/*.js))
 
 
