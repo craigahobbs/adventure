@@ -472,6 +472,13 @@ test('hints - where the player is first, a nudge before the answer, and where th
     assert.match(hint(passed('paddle', stepOf('goTo', {'place': 'tunnel'}))), /^There is a paddle in the root cellar\./);
     assert.match(hint(passed('flute', stepOf('turn', {'thing': 'crank'}) + 1)), /There is a flute on the chapel altar\.$/);
 
+    // The salamander - awake without the flute, awake with it, and asleep
+    const awake = passed('flute', stepOf('playMusic'));
+    assert.equal(awake.room, 'forge');
+    assert.match(hint(awake), /There is a flute on the chapel altar\.$/);
+    assert.match(hint(playedTo(stepOf('playMusic'))), /loves music more than fire\.$/);
+    assert.match(hint(playedTo(stepOf('playMusic') + 1)), /^With the salamander asleep, take the Heartfire/);
+
     // Across the river, without the paddle - where it was left
     const library = playedTo(stepOf('take', {'thing': 'hourglass'}));
     library.act('drop', {'thing': 'paddle'});
